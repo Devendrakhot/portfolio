@@ -5,7 +5,7 @@
 [build.environment]
   NODE_VERSION = "20"
 [[redirects]]
-  from = "https://old-domain.com*"
-  to = "https://new-domain.com"
+  from = "devendrakhot.netlify.app"
+  to = "devendrakhot.in"
   status = 301
   force = true
