@@ -55,7 +55,7 @@ const SKILLS = [
 
 const EXPERIENCE = [
   {
-    role: 'Jr. Software Developer',
+    role: 'Software Developer',
     company: 'Central Chinmaya Mission Trust (CCMT)',
     period: 'Dec 2024 – Present',
     location: 'Mumbai, India',
@@ -218,7 +218,7 @@ function Navbar() {
 /* ─── Hero ─── */
 function Hero() {
   const [typed, setTyped] = useState('');
-  const full = 'Junior Software Developer';
+  const full = 'Software Developer';
 
   useEffect(() => {
     let i = 0;
@@ -594,7 +594,7 @@ function Footer() {
               Devendra Khot
             </p>
             <p className="text-sm" style={{ color: 'var(--muted)', fontFamily: "'Fira Code', monospace" }}>
-              Junior Software Developer · Mumbai
+              Software Developer · Mumbai
             </p>
           </div>
 
